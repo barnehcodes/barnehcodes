@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/frieren.webp" alt="Frieren landscapes" width="100%"/>
+  <img src="assets/frieren.webp" alt="Frieren landscapes" width="480"/>
 </p>
 
 <h1 align="center">⚔️ Otmane El Bekkaoui ⚔️</h1>
